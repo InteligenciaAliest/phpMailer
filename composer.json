@@ -1,0 +1,14 @@
+{
+    "name": "aliest/mailer",
+    "description": "enviar email da aliest",
+    "type": "libary",
+    "require": {
+        "phpmailer/phpmailer": "^6.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Aliest\\Mailer\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
